@@ -163,7 +163,7 @@
   </div>
 </section>
 
-<section id="settings" class="login" hidden>
+<section id="settings-view" class="login" hidden>
   <div class="login-card">
     <div class="logo">✓</div>
     <h1>设置</h1>
@@ -587,7 +587,7 @@
 
   /* ---------- 设置 / 登录 ---------- */
 
-  var VIEWS = ["#boot", "#setup", "#settings", "#app"];
+  var VIEWS = ["#boot", "#setup", "#settings-view", "#app"];
   function showView(name) {
     VIEWS.forEach(function (sel) { $(sel).hidden = sel !== name; });
   }
@@ -614,7 +614,7 @@
     $("#set-token").textContent = maskToken(ui.token);
     var last = ui.lastRun && ui.lastRun.beijing ? "今天 " + String(ui.lastRun.beijing).slice(11, 19) : "—";
     $("#set-updated").textContent = last;
-    showView("#settings");
+    showView("#settings-view");
   }
 
   function hideSettings() {
