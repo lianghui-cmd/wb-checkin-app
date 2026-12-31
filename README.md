@@ -4,7 +4,7 @@
 **电脑不用开机**。
 
 - 在线地址（GitHub Pages）：<https://lianghui-cmd.github.io/wb-checkin-app/>
-- 安卓 APK（同一页面的 WebView 壳）：<https://github.com/lianghui-cmd/wb-checkin-app/releases/download/v1.0.0/WorkBuddy-Checkin-v1.0.apk>
+- 安卓 APK（同一页面的 WebView 壳）：<https://github.com/lianghui-cmd/wb-checkin-app/releases/latest/download/WorkBuddy-Checkin.apk>
 - 可"添加到主屏幕"，图标+全屏，用起来像 App（PWA，不是 APK）
 - 查看/修改 APK 工程：`D:\deepseekdate\wb-checkin-apk\`（`build.ps1` 一键构建）
 
